@@ -1,0 +1,24 @@
+# Immagini da conservare: origine | nome della copia | licenza del software
+# Aggiungere una riga solo dopo aver controllato che la licenza permetta di ridistribuirla.
+# Il registro delle licenze e' in PIANO-CONTAINER.md: qui solo le immagini che si possono copiare.
+# Esclusa per ora: kasmweb/core-kali-rolling.
+alpine | alpine | software libero (varie)
+ubuntu | ubuntu | software libero (varie), marchio Canonical
+nginx:alpine | nginx | BSD-2-Clause
+httpd | httpd | Apache-2.0
+php:apache | php | PHP-3.01
+node:20 | node | MIT
+python:3 | python | PSF-2.0
+quay.io/jupyter/base-notebook | jupyter-base-notebook | BSD-3-Clause
+mariadb | mariadb | GPL-2.0
+mysql:8 | mysql | GPL-2.0 (Community)
+postgres:16 | postgres | PostgreSQL
+quay.io/frrouting/frr:9.1.0 | frrouting | GPL-2.0
+ghcr.io/srl-labs/clab | clab | BSD-3-Clause
+# da verificare: ghcr.io/gns3/frr | gns3-frr | GPL
+# da verificare: ghcr.io/gns3/ubuntu | gns3-ubuntu | software libero (varie)
+# da verificare: ghcr.io/gns3/webterm | gns3-webterm | software libero (varie)
+# da verificare: ghcr.io/gns3/kalilinux | gns3-kalilinux | software libero (varie), marchio Kali
+linuxserver/webtop | webtop | GPL-3.0
+lscr.io/linuxserver/kali-linux | kali-linux | GPL-3.0 (immagine), marchio Kali
+valkey/valkey:8 | valkey | BSD-3-Clause

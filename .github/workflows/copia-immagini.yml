@@ -1,0 +1,35 @@
+name: Copia immagini
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 4 3 * *" # il 3 di ogni mese
+permissions:
+  contents: write
+  packages: write
+concurrency: copia-immagini
+jobs:
+  copia:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - name: Installa skopeo
+        run: command -v skopeo || (sudo apt-get update && sudo apt-get install -y skopeo)
+      - name: Accesso al registro
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: echo "$TOKEN" | skopeo login ghcr.io -u "${{ github.actor }}" --password-stdin
+      - name: Copia
+        env:
+          ORG: ${{ github.repository_owner }}
+        run: ./copia.sh
+      # Anche se una immagine non riesce, le altre copie vanno registrate.
+      - name: Registra le copie
+        if: always()
+        run: |
+          git add immagini.json
+          git diff --cached --quiet && exit 0
+          git config user.name "copia-immagini"
+          git config user.email "actions@users.noreply.github.com"
+          git commit -m "Aggiorna l'elenco delle copie"
+          git push
