@@ -1,0 +1,69 @@
+{
+  "formato": 1,
+  "immagini": {
+    "alpine": {
+      "copia": "ghcr.io/netsketch-architect/alpine@sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e",
+      "versione": "latest-20261230"
+    },
+    "ubuntu": {
+      "copia": "ghcr.io/netsketch-architect/ubuntu@sha256:a8417def3fc37c2d8cf513fe69ef871d415a45a27847779fae461c5047710edd",
+      "versione": "latest-20261230"
+    },
+    "nginx:alpine": {
+      "copia": "ghcr.io/netsketch-architect/nginx@sha256:25a0ee122bb000ec1286aa01f6dd34c8e01fb1a2c730e723398c513093cdc2c8",
+      "versione": "alpine-20261230"
+    },
+    "httpd": {
+      "copia": "ghcr.io/netsketch-architect/httpd@sha256:1d8c9f08f254f0c26dd44956602919754ee47cc82290f6ab57ea8b89ee9490fc",
+      "versione": "latest-20261230"
+    },
+    "php:apache": {
+      "copia": "ghcr.io/netsketch-architect/php@sha256:e3165d36189834070b41574d388dbd831cc5ecfefe0e925e2bcc49dfdf42fca5",
+      "versione": "apache-20261230"
+    },
+    "node:20": {
+      "copia": "ghcr.io/netsketch-architect/node@sha256:8f693eaa7e0a8e71560c9a82b55fd54c2ae920a2ba5d2cde28bac7d1c01c9ba5",
+      "versione": "20-20261230"
+    },
+    "python:3": {
+      "copia": "ghcr.io/netsketch-architect/python@sha256:df4a11766eb1fc814c2c6ee97f40f2b1344721187b8ba625cd4339577823c1c3",
+      "versione": "3-20261230"
+    },
+    "quay.io/jupyter/base-notebook": {
+      "copia": "ghcr.io/netsketch-architect/jupyter-base-notebook@sha256:2bd1df600dabe6a33eef6484c39f0ced6583fe088bbe67a7dfd31c3ca91309c2",
+      "versione": "latest-20261230"
+    },
+    "mariadb": {
+      "copia": "ghcr.io/netsketch-architect/mariadb@sha256:396c449ce655b679f6abca2ecbcf7c2dfe1df233b3f22d83f2db17d5fcd1006c",
+      "versione": "latest-20261230"
+    },
+    "mysql:8": {
+      "copia": "ghcr.io/netsketch-architect/mysql@sha256:40cbe63f35f4ebcf8261d4bf3eceabce8a7d0043fef38b36315206a0c91a60ea",
+      "versione": "8-20261230"
+    },
+    "postgres:16": {
+      "copia": "ghcr.io/netsketch-architect/postgres@sha256:8c56a5f8982cf54400049fdfa1887ac6c3894f9a3c2e1c96646a69a7b9751084",
+      "versione": "16-20261230"
+    },
+    "quay.io/frrouting/frr:9.1.0": {
+      "copia": "ghcr.io/netsketch-architect/frrouting@sha256:f310c2ebb3827fa03b9674ee05e70a7d5eef2123bcc3b475eb2ef14dafcb52b4",
+      "versione": "9.1.0-20261230"
+    },
+    "ghcr.io/srl-labs/clab": {
+      "copia": "ghcr.io/netsketch-architect/clab@sha256:45c5f52d0fcd16c3436e20e3dcbcea978b37172ae195a5cbfa42f46f395290ed",
+      "versione": "latest-20261230"
+    },
+    "linuxserver/webtop": {
+      "copia": "ghcr.io/netsketch-architect/webtop@sha256:449162be58ec3f60f0bc83b2f3c303d12c4bb5d780e65e091fcd6fed550ceb38",
+      "versione": "latest-20261230"
+    },
+    "lscr.io/linuxserver/kali-linux": {
+      "copia": "ghcr.io/netsketch-architect/kali-linux@sha256:4e486648f5e22f8dd53ba94507780f601699ddf9dd6333c7ebc56a38eff1abaa",
+      "versione": "latest-20261230"
+    },
+    "valkey/valkey:8": {
+      "copia": "ghcr.io/netsketch-architect/valkey@sha256:77155c89fcd7fd7a2c129f308630ca0807dc152b913897c7b03e5cfc29197dc0",
+      "versione": "8-20261230"
+    }
+  }
+}
